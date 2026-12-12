@@ -18,7 +18,7 @@
 
 /* Navigation */
 
-.nav-pills .nav-link.active, {
+.nav-pills .nav-link.active {
   border-radius: var(--bs-btn-border-radius);
   color: revert;
   background-color: rgba(var(--bs-primary-rgb), .1);
@@ -107,12 +107,7 @@ a:not(:hover) {
 }
 
 .bg-primary,
-.btn-primary,
-.btn-secondary,
-.bg-secondary,
-.btn-success,
-.btn-info,
-.btn-danger {
+.bg-secondary {
   color: var(--bs-white) !important;
 }
 
